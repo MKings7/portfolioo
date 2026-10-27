@@ -39,13 +39,16 @@ function Education() {
         { icon: 'fas fa-leaf', name: 'Spring Boot', color: '#6db33f' },
         { icon: 'fas fa-rocket', name: 'Vibe Coding', color: '#ff6b6b' },
         { icon: 'fas fa-robot', name: 'Programming with AI', color: '#9b59b6' },
+        { icon: 'fas fa-chart-line', name: 'Pandas & NumPy', color: '#150458' },
+        { icon: 'fas fa-brain', name: 'Scikit-learn / ML', color: '#f89939' },
+        { icon: 'fab fa-whatsapp', name: 'WhatsApp AI Automation', color: '#25d366' },
     ]
 
     const learningItems = [
-        { icon: 'fab fa-python', text: 'Python for Data Science & Machine Learning' },
-        { icon: 'fas fa-chart-pie', text: 'Data Analysis & Visualization (Pandas, NumPy)' },
-        { icon: 'fas fa-cloud', text: 'Cloud Computing Fundamentals (AWS/Azure)' },
-        { icon: 'fas fa-database', text: 'Advanced Database Optimization' }
+        { icon: 'fas fa-cloud', text: 'Cloud Computing Fundamentals & Architecture (AWS/Azure)' },
+        { icon: 'fas fa-database', text: 'Advanced Database Optimization & Scaling' },
+        { icon: 'fas fa-network-wired', text: 'Enterprise Generative AI & LLM Systems' },
+        { icon: 'fas fa-microchip', text: 'Microservices & Distributed Architecture' }
     ]
 
     return (

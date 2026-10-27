@@ -1,6 +1,12 @@
 function Projects() {
     const projects = [
         {
+            icon: 'fab fa-whatsapp',
+            title: 'AI WhatsApp Communication Assistant',
+            description: 'AI-driven automated messaging solution integrated with WhatsApp to respond to inquiries from parents and students in real-time, drastically reducing response overhead and elevating communication efficiency.',
+            tech: ['Python', 'OpenAI/Gemini API', 'WhatsApp Business API', 'Webhooks']
+        },
+        {
             icon: 'fas fa-school',
             title: 'School Management System',
             description: 'Comprehensive web application for managing student records, attendance tracking, academic performance analysis, and administrative workflows.',

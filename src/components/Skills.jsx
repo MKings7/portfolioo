@@ -46,10 +46,11 @@ function Skills() {
         },
         {
             icon: 'fas fa-chart-line',
-            title: 'Data Analysis',
+            title: 'Data Analysis & ML',
             skills: [
-                { name: 'Pandas/NumPy', level: 75 },
-                { name: 'Matplotlib', level: 70 },
+                { name: 'Pandas/NumPy', level: 85 },
+                { name: 'Matplotlib', level: 80 },
+                { name: 'Scikit-learn / ML', level: 75 },
                 { name: 'Excel Advanced', level: 90 },
             ]
         },

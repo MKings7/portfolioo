@@ -7,9 +7,10 @@ function Experience() {
             icon: 'fas fa-briefcase',
             achievements: [
                 {
-                    category: 'Software Development',
+                    category: 'Software Development & AI Automation',
                     icon: 'fas fa-code',
                     items: [
+                        'Engineered AI-driven response automation on WhatsApp to streamline parent and student inquiries, providing immediate responses and improving communication efficiency',
                         'Built web applications using PHP, JavaScript serving 300+ students',
                         'Created automated dashboards with Python & Google Apps Script',
                         'Deployed parent portal increasing engagement by 45%',
@@ -29,14 +30,14 @@ function Experience() {
                     category: 'Key Achievements',
                     icon: 'fas fa-chart-line',
                     items: [
-                        'Managed KES 1.2M+ ICT modernization project',
+                        'Spearheaded campus-wide ICT modernization project covering networking and systems overhaul',
                         'Conducted data analysis and provided comprehensive reports for stakeholders',
                         'Reduced IT ticket backlog by 60%',
                         'Zero cybersecurity incidents in 5 years'
                     ]
                 }
             ],
-            tags: ['PHP', 'Python', 'JavaScript', 'MySQL', 'WordPress', 'React', 'Selenium']
+            tags: ['PHP', 'Python', 'AI Automation', 'WhatsApp API', 'Pandas', 'MySQL', 'WordPress', 'React']
         },
         {
             title: 'Freelance Programmer & Coding Instructor',
