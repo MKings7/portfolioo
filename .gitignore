@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Original records and superseded drafts stay on the owner's machine.
+/*.pdf
+/public/*.pdf
+/public/signature.png
+/src/assets/signature.png
+/site-assets/mark.svg
+/site-assets/Martin-Munyua-CV.pdf
